@@ -24,6 +24,8 @@ createAppKit({
   themeMode: "dark",
   features: {
     analytics: true,
+    socials: false,
+    email: false,
   },
 });
 
