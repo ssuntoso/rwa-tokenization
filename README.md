@@ -2,7 +2,9 @@
 
 A full-stack tokenization platform for creating and managing real-world asset (RWA) and stock tokens on **EVM (Sepolia)** and **Solana (Devnet)** blockchains.
 
-Built with Next.js, Tailwind CSS, Reown AppKit (WalletConnect), OpenZeppelin, and Solana SPL Token.
+Built with Next.js, Tailwind CSS, Reown AppKit (WalletConnect), OpenZeppelin, and Solana SPL Token. 
+
+Demo PoC: [https://rwa-poc.seansuntoso.com](https://rwa-poc.seansuntoso.com)
 
 ## Features
 
